@@ -1,0 +1,115 @@
+2026-01-25T09:07:53.117Z: 25116  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-25T09:07:53.562Z: 25116  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-25T09:08:00.081Z: 25116  [INFO] Using number of intra-op threads: 1
+2026-01-25T09:08:01.164Z: 25116  [INFO] Embedding provider initialized.
+2026-01-25T09:08:01.169Z: 25116  [INFO] Using number of intra-op threads: 1
+2026-01-25T09:08:02.178Z: 25116  [INFO] Embedding provider initialized.
+2026-01-25T14:43:58.950Z: 30632  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-25T14:44:04.207Z: 30632  [INFO] Using number of intra-op threads: 1
+2026-01-25T14:44:05.811Z: 30632  [INFO] Embedding provider initialized.
+2026-01-27T23:02:21.858Z: 11640  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-27T23:02:31.516Z: 11640  [INFO] Using number of intra-op threads: 1
+2026-01-27T23:02:32.890Z: 11640  [INFO] Embedding provider initialized.
+2026-01-27T23:02:33.114Z: 11640  [INFO] start building tree index for c:\Users\student\.aws
+2026-01-27T23:11:59.498Z: 11640  [INFO] Found 0 symbols in this workspace among folders: c:\Users\student\.aws
+2026-01-28T17:34:56.209Z: 8824  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-28T17:34:56.224Z: 4524  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-28T17:35:02.101Z: 8824  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-28T17:35:14.706Z: 4524  [INFO] Using number of intra-op threads: 1
+2026-01-28T17:35:18.220Z: 4524  [INFO] Embedding provider initialized.
+2026-01-28T17:35:14.639Z: 8824  [INFO] Using number of intra-op threads: 1
+2026-01-28T17:35:18.208Z: 8824  [INFO] Embedding provider initialized.
+2026-01-28T17:35:18.411Z: 8824  [INFO] Using number of intra-op threads: 1
+2026-01-28T17:35:20.408Z: 8824  [INFO] Embedding provider initialized.
+2026-01-28T17:35:20.688Z: 8824  [INFO] start building tree index for c:\Users\student\.aws
+2026-01-31T08:44:10.005Z: 20364  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-31T08:44:10.505Z: 20364  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-31T08:45:48.480Z: 26620  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-31T08:45:49.003Z: 26620  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-01-31T08:45:55.686Z: 26620  [INFO] Device is not connected to power source. Set thread to 1.
+2026-01-31T08:45:55.686Z: 26620  [INFO] Using number of intra-op threads: 1
+2026-01-31T08:45:56.353Z: 26620  [INFO] Embedding provider initialized.
+2026-01-31T08:45:56.359Z: 26620  [INFO] Using number of intra-op threads: 1
+2026-01-31T08:45:56.358Z: 26620  [INFO] Device is not connected to power source. Set thread to 1.
+2026-01-31T08:45:56.824Z: 26620  [INFO] Embedding provider initialized.
+2026-02-01T11:46:02.341Z: 20512  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-01T11:46:30.540Z: 20512  [INFO] Using number of intra-op threads: 1
+2026-02-01T11:46:33.274Z: 20512  [INFO] Embedding provider initialized.
+2026-02-01T11:46:35.410Z: 20512  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-01T11:46:35.884Z: 20512  [INFO] Finished parsing 1 javascript files. Time 466.15ms
+2026-02-10T12:54:00.429Z: 4540  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-10T12:54:03.062Z: 4540  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-10T12:54:11.827Z: 4540  [INFO] Using number of intra-op threads: 1
+2026-02-10T12:54:13.481Z: 4540  [INFO] Embedding provider initialized.
+2026-02-10T12:54:13.511Z: 4540  [INFO] Using number of intra-op threads: 1
+2026-02-10T12:54:14.577Z: 4540  [INFO] Embedding provider initialized.
+2026-02-10T13:09:33.697Z: 6436  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-10T13:09:39.904Z: 6436  [INFO] Device is not connected to power source. Set thread to 1.
+2026-02-10T13:09:39.905Z: 6436  [INFO] Using number of intra-op threads: 1
+2026-02-10T13:09:41.108Z: 6436  [INFO] Embedding provider initialized.
+2026-02-11T04:31:27.428Z: 3304  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T06:17:40.900Z: 6264  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T06:17:47.848Z: 6264  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T06:17:50.793Z: 6264  [INFO] Using number of intra-op threads: 1
+2026-02-11T06:17:52.637Z: 6264  [INFO] Embedding provider initialized.
+2026-02-11T06:17:52.710Z: 6264  [INFO] Using number of intra-op threads: 1
+2026-02-11T06:17:55.117Z: 6264  [WARN] Fall back to CPU execution provider.
+2026-02-11T06:17:57.056Z: 6264  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T06:17:58.106Z: 6264  [INFO] Finished parsing 1 javascript files. Time 996.75ms
+2026-02-11T20:10:32.404Z: 30852  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:10:33.336Z: 30852  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:10:39.377Z: 30852  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:10:40.660Z: 30852  [INFO] Embedding provider initialized.
+2026-02-11T20:10:40.672Z: 30852  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:10:41.705Z: 30852  [INFO] Embedding provider initialized.
+2026-02-11T20:10:42.527Z: 30852  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T20:10:42.723Z: 30852  [INFO] Finished parsing 1 javascript files. Time 192.54ms
+2026-02-11T20:10:49.300Z: 15656  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:10:50.070Z: 15656  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:10:52.172Z: 15656  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:10:53.201Z: 15656  [INFO] Embedding provider initialized.
+2026-02-11T20:10:53.227Z: 15656  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:10:54.332Z: 15656  [INFO] Embedding provider initialized.
+2026-02-11T20:10:55.287Z: 15656  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T20:10:55.500Z: 15656  [INFO] Finished parsing 1 javascript files. Time 209.48ms
+2026-02-11T20:10:59.539Z: 24780  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:10:59.851Z: 24780  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:11:02.064Z: 24780  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:11:03.097Z: 24780  [INFO] Embedding provider initialized.
+2026-02-11T20:11:03.107Z: 24780  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:11:03.979Z: 24780  [INFO] Embedding provider initialized.
+2026-02-11T20:11:04.838Z: 24780  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T20:11:04.998Z: 24780  [INFO] Finished parsing 1 javascript files. Time 157.86ms
+2026-02-11T20:11:10.159Z: 25196  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:11:10.781Z: 25196  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:11:14.010Z: 25196  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:11:14.566Z: 25196  [INFO] Embedding provider initialized.
+2026-02-11T20:11:14.574Z: 25196  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:11:15.778Z: 25196  [INFO] Embedding provider initialized.
+2026-02-11T20:11:16.591Z: 25196  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T20:11:16.739Z: 25196  [INFO] Finished parsing 1 javascript files. Time 145.79ms
+2026-02-11T20:11:20.335Z: 19732  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:11:20.721Z: 19732  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T20:11:22.899Z: 19732  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:11:23.623Z: 19732  [INFO] Embedding provider initialized.
+2026-02-11T20:11:23.637Z: 19732  [INFO] Using number of intra-op threads: 1
+2026-02-11T20:11:24.237Z: 19732  [INFO] Embedding provider initialized.
+2026-02-11T20:11:24.845Z: 19732  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T20:11:24.969Z: 19732  [INFO] Finished parsing 1 javascript files. Time 123.37ms
+2026-02-11T20:57:18.797Z: 19732  [INFO] Finished parsing 1 javascript files. Time 36.53ms
+2026-02-11T21:05:14.593Z: 4192  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T21:05:16.352Z: 4192  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T21:05:25.282Z: 4192  [INFO] Using number of intra-op threads: 1
+2026-02-11T21:05:26.768Z: 4192  [INFO] Embedding provider initialized.
+2026-02-11T21:05:26.780Z: 4192  [INFO] Using number of intra-op threads: 1
+2026-02-11T21:05:28.428Z: 4192  [INFO] Embedding provider initialized.
+2026-02-11T21:05:29.210Z: 4192  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T21:05:29.527Z: 4192  [INFO] Finished parsing 1 javascript files. Time 298.22ms
+2026-02-11T21:10:03.859Z: 24640  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T21:10:04.379Z: 24640  [WARN] Unknown tokenizer class "CodeSageTokenizer", attempting to construct from base class.
+2026-02-11T21:10:07.922Z: 24640  [INFO] Using number of intra-op threads: 1
+2026-02-11T21:10:08.548Z: 24640  [INFO] Embedding provider initialized.
+2026-02-11T21:10:08.555Z: 24640  [INFO] Using number of intra-op threads: 1
+2026-02-11T21:10:09.353Z: 24640  [INFO] Embedding provider initialized.
+2026-02-11T21:10:10.083Z: 24640  [INFO] start building tree index for c:\Users\student\.aws\amazonq
+2026-02-11T21:10:10.194Z: 24640  [INFO] Finished parsing 1 javascript files. Time 109.97ms
